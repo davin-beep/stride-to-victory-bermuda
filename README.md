@@ -13,6 +13,7 @@ A fan-made Bermuda Triangle expansion for the Japanese 3DS game
   trial deck in the in-game shop.
 - **Emi Sendou.** Find her on page 3 of the avatar picker, with custom voice
   lines, cut-ins, and an ocean playmat.
+- **NO G-GUARDIAN** I didn't add G-Guardian because I like the philosophy of VGZero. (Yup 2 bermuda cards gone to waste, deal with it)
 
 ## Install on Azahar or Citra
 
@@ -25,5 +26,7 @@ without game updates. Back up your save before playing.
 4. Open the chosen variant’s `0004000000170500` folder. Copy `exheader.bin`,
    `exefs/`, and `romfs/` into the mods location, then start the game.
 
+## Why Bermuda?
+Cmon guys.
 
 *Unofficial fan project. Requires your own copy of the game.*
