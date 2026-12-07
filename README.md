@@ -21,9 +21,8 @@ Use your own clean dump of the Japanese cartridge (`0004000000170500`)
 without game updates. Back up your save before playing.
 
 1. Download and extract the mod ZIP from [Releases](../../releases).
-2. Choose **Standard** or **2x Animation**.
-3. Right-click the game in the emulator and select **Open Mods Location**.
-4. Open the chosen variant’s `0004000000170500` folder. Copy `exheader.bin`,
+2. Right-click the game in the emulator and select **Open Mods Location**.
+3. Open the chosen variant’s `0004000000170500` folder. Copy `exheader.bin`,
    `exefs/`, and `romfs/` into the mods location, then start the game.
 
 ## Why Bermuda?
