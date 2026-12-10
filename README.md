@@ -37,7 +37,7 @@ To switch versions, delete the old files from the mods location first.
   clan filter. Packs are shown by set code (BT01, G-CB01, ...).
 - Fixed: Velvet Voice, Raindear's drive check skill never activated.
 - Fixed: the Debut of the Divas trial deck now gives every card up to its deck limit.
-
+- Fixed: Soul Charge and Counter Charge icons were swapped in some new cards' skill text. [10 Dec]
 
 ## Why Bermuda?
 Cmon guys.
